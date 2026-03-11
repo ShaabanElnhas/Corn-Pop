@@ -2,6 +2,8 @@
 
 A React application for searching movies, viewing details, rating them, and tracking your personal watched list — all powered by the [OMDb API](https://www.omdbapi.com/).
 
+> **🌐 Live Demo:** [Click here to try usePopcorn live!](https://shaabanelnhas.github.io/usepopcorn/)
+
 ## ✨ Features
 
 - **🔍 Movie Search** — Search the OMDb database by title with live results
@@ -31,58 +33,5 @@ A React application for searching movies, viewing details, rating them, and trac
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/usepopcorn.git
+   git clone [https://github.com/shaabanelnhas/usepopcorn.git](https://github.com/shaabanelnhas/usepopcorn.git)
    cd usepopcorn
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Set up environment variables**
-   
-   Create a `.env` file in the root directory:
-   ```
-   REACT_APP_OMDB_KEY=your_api_key_here
-   ```
-
-4. **Start the development server**
-   ```bash
-   npm start
-   ```
-   Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-## 📁 Project Structure
-
-```
-src/
-├── components/         # UI components
-│   ├── Box.js          # Collapsible container
-│   ├── ErrorMessage.js # Error display
-│   ├── Loader.js       # Loading spinner
-│   ├── Logo.js         # App logo
-│   ├── Main.js         # Main layout
-│   ├── Movie.js        # Movie list item
-│   ├── MovieDetails.js # Full movie details view
-│   ├── MovieList.js    # Search results list
-│   ├── NavBar.js       # Navigation bar
-│   ├── NumResults.js   # Results counter
-│   ├── Search.js       # Search input
-│   ├── WatchedMovie.js # Watched list item
-│   ├── WatchedMovieList.js
-│   └── WatchedSummary.js
-├── hooks/              # Custom React hooks
-│   ├── useKey.js       # Keyboard event handler
-│   ├── useLocalStorageState.js  # Persistent state
-│   └── useMovies.js    # Movie fetching logic
-├── StarRating.js       # Reusable star rating component
-├── config.js           # API configuration
-├── App.js              # Root component
-├── index.js            # Entry point
-└── index.css           # Global styles
-```
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
